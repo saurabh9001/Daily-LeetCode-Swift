@@ -4,9 +4,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1929-concatenation-of-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2733-neither-minimum-nor-maximum) |
 ## Sorting
 |  |
 | ------- |
 | [2733-neither-minimum-nor-maximum](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2733-neither-minimum-nor-maximum) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
