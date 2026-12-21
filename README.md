@@ -5,13 +5,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1929-concatenation-of-array) |
+| [2706-buy-two-chocolates](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2733-neither-minimum-nor-maximum) |
 ## Sorting
 |  |
 | ------- |
+| [2706-buy-two-chocolates](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2733-neither-minimum-nor-maximum) |
 ## Simulation
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1929-concatenation-of-array) |
+## Greedy
+|  |
+| ------- |
+| [2706-buy-two-chocolates](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2706-buy-two-chocolates) |
 <!---LeetCode Topics End-->
