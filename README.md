@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0001-two-sum) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1470-shuffle-the-array](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1512-number-of-good-pairs) |
@@ -61,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0020-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
