@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Greedy
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0258-add-digits) |
 | [1512-number-of-good-pairs](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -66,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
