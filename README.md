@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0258-add-digits) |
 | [1512-number-of-good-pairs](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/1512-number-of-good-pairs) |
+| [2413-smallest-even-multiple](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2413-smallest-even-multiple) |
 ## Counting
 |  |
 | ------- |
@@ -72,4 +73,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/saurabh9001/Daily-LeetCode-Swift/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
